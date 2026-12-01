@@ -16,27 +16,28 @@ export interface Project {
 
 export const projectsData: Project[] = [
   {
-    slug: "klinik-firdaus-scheduling",
-    title: "Sistem Penjadwalan Poli Gigi Klinik Firdaus",
-    category: "Healthcare & Appointment System",
-    tagline: "Streamlining dental patient workflows and doctor availability",
+    slug: "mfp-academy-portal",
+    title: "MFP Academy — Future Football Educare",
+    category: "Sports Academy • Web Platform",
+    tagline: "Academy information portal and training management system",
     description:
-      "A comprehensive digital appointment and queue management web platform engineered for Klinik Firdaus dental polyclinic, replacing paper queues with automated slot bookings.",
+      "A full-stack Laravel web platform built for Future Football Educare (MFP Academy), uniting a public academy portal for training schedules, age-group teams, news/events, gallery, and merchandise with a dedicated admin management dashboard.",
     problem:
-      "Manual appointment logging caused frequent patient queue overflows, doctor scheduling clashes, and lack of historical visit records.",
+      "Managing age-group training schedules, session evaluation reports, event updates, gallery media, and academy inquiries manually made coordination across admins, coaches, players, and visitors fragmented.",
     solution:
-      "Implemented a real-time scheduling portal with dynamic doctor slot allocation, WhatsApp-friendly confirmation flows, and an intuitive clinic administrative dashboard.",
-    role: "Full-Stack Developer (UI Design, Database Schema, API Integration)",
+      "Built a Laravel 11 web application featuring searchable and paginated training schedules, age-group team rosters, slug-based event pages, merchandise catalog, and an authenticated admin dashboard for schedules, training reports, users, and inbox messages.",
+    role: "Full-Stack Developer (Laravel Architecture, Database Migrations, Blade UI)",
     technologies: [
-      "Next.js",
-      "TypeScript",
-      "Tailwind CSS",
-      "PostgreSQL",
-      "REST API",
+      "PHP",
+      "Laravel 11",
+      "Blade",
+      "Bootstrap",
+      "SQLite",
+      "Vite",
     ],
     featured: true,
-    status: "Completed / Client System",
-    // Note: External links omitted per PRD content guidelines (internal client system)
+    status: "Capstone Project",
+    // Note: Git remote found locally at https://github.com/aryalasulika/mfp-academy — add repositoryUrl once confirmed publicly accessible
   },
   {
     slug: "bluesea-lounge-pos",

@@ -52,7 +52,7 @@ export const enTranslations: TranslationDictionary = {
     titleBefore: "Engineered projects with ",
     titleHighlight: "real purpose.",
     description:
-      "Production web applications built to resolve specific operational challenges — from healthcare queue automation to high-frequency lounge orders and enterprise workforce portals.",
+      "Web applications built to address specific operational challenges — from football academy management portals to high-frequency lounge orders and enterprise workforce portals.",
     challengeLabel: "Challenge & Context",
     solutionLabel: "Engineered Solution",
     roleLabel: "My Contribution & Role",
@@ -63,17 +63,17 @@ export const enTranslations: TranslationDictionary = {
       "Each system has custom workflow diagrams, database schemas, and operational requirements that can be shared during project discussions.",
     deepDiveCta: "Request Tech Deep Dive →",
     items: {
-      "klinik-firdaus-scheduling": {
-        slug: "klinik-firdaus-scheduling",
-        title: "Sistem Penjadwalan Poli Gigi Klinik Firdaus",
-        category: "Healthcare & Appointment System",
-        tagline: "Streamlining dental patient workflows and doctor availability",
+      "mfp-academy-portal": {
+        slug: "mfp-academy-portal",
+        title: "MFP Academy — Future Football Educare",
+        category: "Sports Academy • Web Platform",
+        tagline: "Academy information portal and training management system",
         problem:
-          "Manual appointment logging caused frequent patient queue overflows, doctor scheduling clashes, and lack of historical visit records.",
+          "Managing age-group training schedules, session evaluation reports, event updates, gallery media, and academy inquiries manually made coordination across admins, coaches, players, and visitors fragmented.",
         solution:
-          "Implemented a real-time scheduling portal with dynamic doctor slot allocation, WhatsApp-friendly confirmation flows, and an intuitive clinic administrative dashboard.",
-        role: "Full-Stack Developer (UI Design, Database Schema, API Integration)",
-        status: "Completed / Client System",
+          "Built a Laravel 11 web application featuring searchable and paginated training schedules, age-group team rosters, slug-based event pages, merchandise catalog, and an authenticated admin dashboard for schedules, training reports, users, and inbox messages.",
+        role: "Full-Stack Developer (Laravel Architecture, Database Migrations, Blade UI)",
+        status: "Capstone Project",
       },
       "bluesea-lounge-pos": {
         slug: "bluesea-lounge-pos",
@@ -183,7 +183,7 @@ export const enTranslations: TranslationDictionary = {
         description:
           "Engineering end-to-end web applications for clients, focusing on responsive UI engineering, backend logic, and production deployment.",
         contributions: [
-          "Designed and deployed the dental polyclinic booking system for Klinik Firdaus with custom doctor scheduling.",
+          "Built the Future Football Educare (MFP Academy) web portal and admin dashboard with Laravel 11 for managing training schedules, session reports, age-group teams, events, gallery, and merchandise.",
           "Built the Bluesea Lounge POS and inventory monitoring web application for streamlined order workflows.",
           "Developed an HR attendance portal with GPS geolocation verification and automated reporting using Laravel.",
         ],
@@ -247,6 +247,5 @@ export const enTranslations: TranslationDictionary = {
     statusHeader: "Current Status",
     backToTop: "Back to Top",
     copyrightText: "All rights reserved.",
-    tagline: "Editorial Brutalism • Modern Portfolio",
   },
 };

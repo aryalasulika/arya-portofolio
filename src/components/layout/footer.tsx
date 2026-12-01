@@ -122,9 +122,6 @@ export function Footer() {
           <div>
             © {currentYear} {siteConfig.name}. {t.footer.copyrightText}
           </div>
-          <div className="sm:text-right">
-            {t.footer.tagline}
-          </div>
         </div>
       </div>
     </footer>

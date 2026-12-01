@@ -18,7 +18,7 @@ export const siteConfig = {
   role: "Full-Stack Developer",
   status: "Available for new projects",
   location: "Indonesia",
-  email: "aryadev.workspace@gmail.com", // clearly labeled placeholder per PRD
-  github: "https://github.com/placeholder", // customizable placeholder
-  linkedin: "https://linkedin.com/in/placeholder", // customizable placeholder
+  email: "aryalasulika28@gmail.com",
+  github: "https://github.com/aryalasulika",
+  linkedin: "https://www.linkedin.com/in/arya-apriansyah-lasulika-957449205",
 };

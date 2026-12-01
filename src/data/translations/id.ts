@@ -52,7 +52,7 @@ export const idTranslations: TranslationDictionary = {
     titleBefore: "Karya rekayasa dengan ",
     titleHighlight: "tujuan nyata.",
     description:
-      "Aplikasi web produksi yang dibangun untuk menjawab tantangan operasional spesifik — mulai dari otomatisasi antrean klinik medis, operasional lounge F&B dengan transaksi cepat, hingga portal presensi SDM korporat.",
+      "Aplikasi web yang dibangun untuk menjawab tantangan operasional spesifik — mulai dari portal manajemen akademi sepak bola, operasional lounge F&B dengan transaksi cepat, hingga portal presensi SDM korporat.",
     challengeLabel: "Tantangan & Konteks",
     solutionLabel: "Solusi Rekayasa",
     roleLabel: "Peran & Kontribusi Saya",
@@ -63,17 +63,17 @@ export const idTranslations: TranslationDictionary = {
       "Setiap sistem memiliki diagram alur kustom, skema database, dan rincian kebutuhan teknis yang siap dibahas dalam sesi diskusi proyek.",
     deepDiveCta: "Diskusikan Kebutuhan Teknis →",
     items: {
-      "klinik-firdaus-scheduling": {
-        slug: "klinik-firdaus-scheduling",
-        title: "Sistem Penjadwalan Poli Gigi Klinik Firdaus",
-        category: "Kesehatan & Manajemen Antrean",
-        tagline: "Mengoptimalkan jadwal dokter dan antrean pasien poli gigi",
+      "mfp-academy-portal": {
+        slug: "mfp-academy-portal",
+        title: "MFP Academy — Future Football Educare",
+        category: "Akademi Sepak Bola • Platform Web",
+        tagline: "Portal informasi akademi dan sistem manajemen latihan sepak bola",
         problem:
-          "Pencatatan janji temu secara manual menimbulkan penumpukan antrean fisik, bentrok ketersediaan dokter gigi, dan kesulitan melacak riwayat kunjungan pasien.",
+          "Pengelolaan jadwal latihan per kelompok usia, laporan hasil latihan, berita acara, galeri, dan pesan kontak secara terpisah menyulitkan koordinasi informasi antara admin, pelatih, peserta, dan publik.",
         solution:
-          "Membangun portal penjadwalan terintegrasi dengan alokasi kuota per sesi dokter secara dinamis, konfirmasi janji temu otomatis, dan dashboard operasional klinik yang mudah digunakan staf.",
-        role: "Full-Stack Developer (Desain Antarmuka, Skema Database, Integrasi API)",
-        status: "Selesai / Sistem Klien",
+          "Membangun aplikasi web Laravel 11 dengan jadwal latihan berfilter dan pagination, halaman tim per kelompok usia, berita/acara berbasis slug, katalog merchandise, serta dashboard admin untuk mengelola jadwal, laporan hasil latihan, pengguna, dan pesan masuk.",
+        role: "Full-Stack Developer (Arsitektur Laravel, Migrasi Database, Antarmuka Blade)",
+        status: "Proyek Capstone",
       },
       "bluesea-lounge-pos": {
         slug: "bluesea-lounge-pos",
@@ -183,7 +183,7 @@ export const idTranslations: TranslationDictionary = {
         description:
           "Mengembangkan aplikasi web end-to-end untuk kebutuhan klien, berfokus pada keandalan logika backend, kualitas antarmuka pengguna, dan deployment produksi.",
         contributions: [
-          "Merancang dan meluncurkan sistem manajemen antrean dan penjadwalan dokter untuk Poli Gigi Klinik Firdaus.",
+          "Membangun portal web dan dashboard admin Future Football Educare (MFP Academy) berbasis Laravel 11 untuk pengelolaan jadwal latihan, laporan hasil latihan, tim kelompok usia, acara, galeri, dan merchandise.",
           "Membangun aplikasi web POS dan pemantauan inventori bahan baku untuk operasional harian Bluesea Lounge.",
           "Mengembangkan portal presensi SDM terverifikasi lokasi GPS dan rekap kehadiran otomatis dengan Laravel.",
         ],
@@ -247,6 +247,5 @@ export const idTranslations: TranslationDictionary = {
     statusHeader: "Status Terkini",
     backToTop: "Kembali ke Atas",
     copyrightText: "Hak cipta dilindungi undang-undang.",
-    tagline: "Editorial Brutalism • Portfolio Modern",
   },
 };

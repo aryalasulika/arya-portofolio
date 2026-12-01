@@ -89,7 +89,7 @@ async function runAudit() {
           await menuButton.click();
           await new Promise((r) => setTimeout(r, 200));
         }
-      } catch (err) {
+      } catch {
         mobileMenuPassed = false;
       }
     }

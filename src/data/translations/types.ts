@@ -138,6 +138,5 @@ export interface TranslationDictionary {
     statusHeader: string;
     backToTop: string;
     copyrightText: string;
-    tagline: string;
   };
 }

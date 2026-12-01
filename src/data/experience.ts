@@ -17,7 +17,7 @@ export const journeyData: JourneyItem[] = [
     description:
       "Engineering end-to-end web applications for clients, focusing on responsive UI engineering, backend logic, and production deployment.",
     contributions: [
-      "Designed and deployed the dental polyclinic booking system for Klinik Firdaus with custom doctor scheduling.",
+      "Built the Future Football Educare (MFP Academy) web portal and admin dashboard with Laravel 11 for managing training schedules, session reports, age-group teams, events, gallery, and merchandise.",
       "Built the Bluesea Lounge POS and inventory monitoring web application for streamlined order workflows.",
       "Developed an HR attendance portal with GPS geolocation verification and automated reporting using Laravel.",
     ],
