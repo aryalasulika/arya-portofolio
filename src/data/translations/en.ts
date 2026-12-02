@@ -52,7 +52,7 @@ export const enTranslations: TranslationDictionary = {
     titleBefore: "Engineered projects with ",
     titleHighlight: "real purpose.",
     description:
-      "Web applications built to address specific operational challenges — from football academy management portals to high-frequency lounge orders and enterprise workforce portals.",
+      "Web applications built to address specific operational challenges — from football academy management portals to regional health-tourism platforms and enterprise workforce portals.",
     challengeLabel: "Challenge & Context",
     solutionLabel: "Engineered Solution",
     roleLabel: "My Contribution & Role",
@@ -75,17 +75,17 @@ export const enTranslations: TranslationDictionary = {
         role: "Full-Stack Developer (Laravel Architecture, Database Migrations, Blade UI)",
         status: "Capstone Project",
       },
-      "bluesea-lounge-pos": {
-        slug: "bluesea-lounge-pos",
-        title: "Bluesea Lounge POS & Inventory",
-        category: "F&B • Point of Sale",
-        tagline: "High-speed order taking and stock control for lounge operations",
+      "happycare-health-tourism": {
+        slug: "happycare-health-tourism",
+        title: "HappyCare — Health Tourism Portal",
+        category: "Health Tourism • Web Platform",
+        tagline: "Central Java medical care and tourism destination directory",
         problem:
-          "Peak-hour paper ticketing resulted in order delivery delays, untracked inventory spoilage, and hours spent on manual daily cashier balancing.",
+          "Patients and medical tourists visiting Central Java lacked a single directory to discover hospitals, available medical services, language support, and nearby travel destinations together.",
         solution:
-          "Built a snappy, responsive web POS interface with table mapping, split-bill processing, instant receipt printing support, and automated daily shift reporting.",
-        role: "Full-Stack Developer (Frontend Architecture & Backend Services)",
-        status: "Completed / Internal System",
+          "Built a Laravel 10 web application featuring keyword search across healthcare facilities and tourist destinations, detailed hospital and tour pages, and a role-based admin panel for managing destinations, services, facilities, contacts, and galleries.",
+        role: "Web Developer (Team Project — Laravel Controllers, Blade UI & Feature Integration)",
+        status: "Academic Team Project",
       },
       "hr-presensi-portal": {
         slug: "hr-presensi-portal",
@@ -184,7 +184,7 @@ export const enTranslations: TranslationDictionary = {
           "Engineering end-to-end web applications for clients, focusing on responsive UI engineering, backend logic, and production deployment.",
         contributions: [
           "Built the Future Football Educare (MFP Academy) web portal and admin dashboard with Laravel 11 for managing training schedules, session reports, age-group teams, events, gallery, and merchandise.",
-          "Built the Bluesea Lounge POS and inventory monitoring web application for streamlined order workflows.",
+          "Collaborated on HappyCare, a Laravel 10 health-tourism web portal for Central Java featuring facility/destination search, multi-role admin management, and MySQL-backed content modules.",
           "Developed an HR attendance portal with GPS geolocation verification and automated reporting using Laravel.",
         ],
       },

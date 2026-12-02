@@ -40,20 +40,28 @@ export const projectsData: Project[] = [
     // Note: Git remote found locally at https://github.com/aryalasulika/mfp-academy — add repositoryUrl once confirmed publicly accessible
   },
   {
-    slug: "bluesea-lounge-pos",
-    title: "Bluesea Lounge POS & Inventory",
-    category: "F&B • Point of Sale",
-    tagline: "High-speed order taking and stock control for lounge operations",
+    slug: "happycare-health-tourism",
+    title: "HappyCare — Health Tourism Portal",
+    category: "Health Tourism • Web Platform",
+    tagline: "Central Java medical care and tourism destination directory",
     description:
-      "A tailored web-based POS system designed for lounge and hospitality management, providing fast table-side ordering, invoice generation, and real-time inventory tracking.",
+      "A collaborative Laravel 10 web platform designed to facilitate health tourism in Central Java by connecting visitors with healthcare facilities, medical services, supported languages, and nearby tourist destinations alongside a multi-role admin dashboard.",
     problem:
-      "Peak-hour paper ticketing resulted in order delivery delays, untracked inventory spoilage, and hours spent on manual daily cashier balancing.",
+      "Patients and medical tourists visiting Central Java lacked a single directory to discover hospitals, available medical services, language support, and nearby travel destinations together.",
     solution:
-      "Built a snappy, responsive web POS interface with table mapping, split-bill processing, instant receipt printing support, and automated daily shift reporting.",
-    role: "Full-Stack Developer (Frontend Architecture & Backend Services)",
-    technologies: ["React", "Node.js", "Express", "MySQL", "Tailwind CSS"],
+      "Built a Laravel 10 web application featuring keyword search across healthcare facilities and tourist destinations, detailed hospital and tour pages, and a role-based admin panel for managing destinations, services, facilities, contacts, and galleries.",
+    role: "Web Developer (Team Project — Laravel Controllers, Blade UI & Feature Integration)",
+    technologies: [
+      "PHP",
+      "Laravel 10",
+      "Blade",
+      "Bootstrap 5",
+      "MySQL",
+      "Vite",
+    ],
     featured: true,
-    status: "Completed / Internal System",
+    status: "Academic Team Project",
+    // Note: Git remote found locally at https://github.com/bukhari0281/si-happycare — add repositoryUrl once confirmed publicly accessible
   },
   {
     slug: "hr-presensi-portal",

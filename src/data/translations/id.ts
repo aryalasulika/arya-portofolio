@@ -52,7 +52,7 @@ export const idTranslations: TranslationDictionary = {
     titleBefore: "Karya rekayasa dengan ",
     titleHighlight: "tujuan nyata.",
     description:
-      "Aplikasi web yang dibangun untuk menjawab tantangan operasional spesifik — mulai dari portal manajemen akademi sepak bola, operasional lounge F&B dengan transaksi cepat, hingga portal presensi SDM korporat.",
+      "Aplikasi web yang dibangun untuk menjawab tantangan operasional spesifik — mulai dari portal manajemen akademi sepak bola, platform informasi wisata kesehatan regional, hingga portal presensi SDM korporat.",
     challengeLabel: "Tantangan & Konteks",
     solutionLabel: "Solusi Rekayasa",
     roleLabel: "Peran & Kontribusi Saya",
@@ -75,17 +75,17 @@ export const idTranslations: TranslationDictionary = {
         role: "Full-Stack Developer (Arsitektur Laravel, Migrasi Database, Antarmuka Blade)",
         status: "Proyek Capstone",
       },
-      "bluesea-lounge-pos": {
-        slug: "bluesea-lounge-pos",
-        title: "Bluesea Lounge POS & Inventory",
-        category: "F&B • Point of Sale",
-        tagline: "Pencatatan pesanan cepat dan pemantauan stok operasional lounge",
+      "happycare-health-tourism": {
+        slug: "happycare-health-tourism",
+        title: "HappyCare — Portal Wisata Kesehatan",
+        category: "Wisata Kesehatan • Platform Web",
+        tagline: "Direktori fasilitas kesehatan dan destinasi wisata Jawa Tengah",
         problem:
-          "Sistem tiket kertas pada jam sibuk memicu keterlambatan penyajian pesanan, selisih perhitungan stok bahan, dan rekonsiliasi kasir harian yang memakan waktu lama.",
+          "Wisatawan medis dan pasien di Jawa Tengah belum memiliki direktori terpadu untuk menelusuri rumah sakit, layanan medis, dukungan bahasa, kontak, dan destinasi wisata sekitar secara bersamaan.",
         solution:
-          "Mengembangkan aplikasi web POS responsif dengan pemetaan meja pelanggan, kalkulasi tagihan fleksibel, cetak struk instan, dan pelaporan pergantian shift kasir harian secara otomatis.",
-        role: "Full-Stack Developer (Arsitektur Frontend & Layanan Backend)",
-        status: "Selesai / Sistem Internal",
+          "Membangun aplikasi web Laravel 10 dengan fitur pencarian fasilitas kesehatan dan wisata, halaman detail layanan serta bahasa yang tersedia, dan panel admin berbasis peran untuk mengelola destinasi, layanan, fasilitas, kontak, dan galeri.",
+        role: "Web Developer (Proyek Tim — Controller Laravel, Antarmuka Blade & Integrasi Fitur)",
+        status: "Proyek Tim Akademik",
       },
       "hr-presensi-portal": {
         slug: "hr-presensi-portal",
@@ -184,7 +184,7 @@ export const idTranslations: TranslationDictionary = {
           "Mengembangkan aplikasi web end-to-end untuk kebutuhan klien, berfokus pada keandalan logika backend, kualitas antarmuka pengguna, dan deployment produksi.",
         contributions: [
           "Membangun portal web dan dashboard admin Future Football Educare (MFP Academy) berbasis Laravel 11 untuk pengelolaan jadwal latihan, laporan hasil latihan, tim kelompok usia, acara, galeri, dan merchandise.",
-          "Membangun aplikasi web POS dan pemantauan inventori bahan baku untuk operasional harian Bluesea Lounge.",
+          "Berkolaborasi membangun HappyCare, portal wisata kesehatan Jawa Tengah berbasis Laravel 10 dengan fitur pencarian fasilitas/destinasi, panel admin multi-peran, dan manajemen konten MySQL.",
           "Mengembangkan portal presensi SDM terverifikasi lokasi GPS dan rekap kehadiran otomatis dengan Laravel.",
         ],
       },

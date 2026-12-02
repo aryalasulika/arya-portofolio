@@ -18,7 +18,7 @@ export const journeyData: JourneyItem[] = [
       "Engineering end-to-end web applications for clients, focusing on responsive UI engineering, backend logic, and production deployment.",
     contributions: [
       "Built the Future Football Educare (MFP Academy) web portal and admin dashboard with Laravel 11 for managing training schedules, session reports, age-group teams, events, gallery, and merchandise.",
-      "Built the Bluesea Lounge POS and inventory monitoring web application for streamlined order workflows.",
+      "Collaborated on HappyCare, a Laravel 10 health-tourism web portal for Central Java featuring facility/destination search, multi-role admin management, and MySQL-backed content modules.",
       "Developed an HR attendance portal with GPS geolocation verification and automated reporting using Laravel.",
     ],
     technologies: ["Next.js", "TypeScript", "React", "Laravel", "MySQL", "PostgreSQL", "Tailwind CSS"],
